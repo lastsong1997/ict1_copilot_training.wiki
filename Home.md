@@ -1,5 +1,6 @@
 ## 個人ワーク1 Copilotに話しかけてみよう
-Excelを使っていて分からないことがあったとき、Web検索をしていませんか？<br style="margin-bottom:10px;">
+Excelを使っていて分からないことがあったとき、Web検索をしていませんか？<br>
+
 いつもの調べ物をCopilotに尋ねた場合の返答を見てみましょう。
 1. Copilotにアクセスしてください　https://copilot.microsoft.com/chats/
 1. 以下のプロンプトをコピーして、貼り付けてください
