@@ -24,7 +24,7 @@ Excelに以下の関数が設定されています。内容を説明して下さ
 
 1. 以下の画像をダウンロードまたはスクリーンショットをとって保存して下さい
 
-![alt](url)
+![alt](https://github.com/lastsong1997/ict1_copilot_training/blob/main/images/image1.jpg)
 
 1. Copilotにアクセスしてください　https://copilot.microsoft.com/chats/
 1. Copilotに1.で保存した画像をアップロードして下さい
