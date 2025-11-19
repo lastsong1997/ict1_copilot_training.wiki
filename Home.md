@@ -23,9 +23,7 @@ Excelに以下の関数が設定されています。内容を説明して下さ
 あなたは技術部門のエンジニア。ミーテングでホワイトボードに書かれた表をExcelに転記する作業に時間がかかっています。Copilotを使えば、画像をアップロードするだけで、表形式に変換してくれます。今回は、実際の画像を使ってその機能を試してみましょう。
 
 1. 以下の画像をダウンロードまたはスクリーンショットをとって保存して下さい
-
 ![alt](https://github.com/lastsong1997/ict1_copilot_training/blob/main/images/image1.jpg)
-
 1. Copilotにアクセスしてください　https://copilot.microsoft.com/chats/
 1. Copilotに1.で保存した画像をアップロードして下さい
 1. 以下のプロンプトをコピーして、送信してください
