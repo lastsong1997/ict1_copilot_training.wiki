@@ -181,7 +181,7 @@ IOWNのしょうたい
 
 挙げられた課題の分類とその影響度にアタリを付け、また世の中の類似例も探します。
 
-ここでは、[Fusionポータルに掲載されている課題例](https://vsn365.sharepoint.com/sites/Fusion_Portal/SitePages/Copilot%E6%B4%BB%E7%94%A8%E8%A1%93%E2%91%A1%E6%83%85%E5%A0%B1%E3%81%AE%E6%95%B4%E7%90%86%E3%81%A8%E3%81%BE%E3%81%A8%E3%82%81.aspx?csf=1&web=1&e=fAKb1s&ovuser=13bce9b3-c38d-4764-b636-26955c3b5750%2cs-tsuritani%40vsn.co.jp&OR=Teams-HL&CT=1763628948220&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNTEwMTYxNjUxMSIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3d%3d&CID=6f2adba1-6044-5000-2609-555c23014c80&cidOR=SPO){:target="_blank"}を使ってCopilotとの対話を試みます。
+ここでは、[Fusionポータルに掲載されている課題例](https://vsn365.sharepoint.com/sites/Fusion_Portal/SitePages/Copilot%E6%B4%BB%E7%94%A8%E8%A1%93%E2%91%A1%E6%83%85%E5%A0%B1%E3%81%AE%E6%95%B4%E7%90%86%E3%81%A8%E3%81%BE%E3%81%A8%E3%82%81.aspx?csf=1&web=1&e=fAKb1s&ovuser=13bce9b3-c38d-4764-b636-26955c3b5750%2cs-tsuritani%40vsn.co.jp&OR=Teams-HL&CT=1763628948220&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNTEwMTYxNjUxMSIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3d%3d&CID=6f2adba1-6044-5000-2609-555c23014c80&cidOR=SPO)を使ってCopilotとの対話を試みます。
 
 1. 以下のプロンプトをコピーして、貼り付けてください。
 
@@ -251,7 +251,7 @@ STEP4：
 ・社員にとって、役職以外のキャリアプランが存在しない
 ・契約開始後の派遣スタッフが基本的に放置されている
 ・組織内で部下に任せるという動きができていない
-・現場マネジメントの主体がＫＰＩになっており、あるべき姿が考えられていない
+・現場マネジメントの主体がKPIになっており、あるべき姿が考えられていない
 ・若手が多いため、営業の案件把握能力が低い
 ・社員が指示待ちで、クリエイティブなことが現場で行えていない
 ・顧客管理システムが煩雑で、入力に手間がかかっている
@@ -272,4 +272,13 @@ STEP4：
 確認した
 ```
 
-5. 以降、さらに新たなプロンプトを入力して、期待する回答が得られるまで反復対話を続けてください。
+5. 以降、さらに新たなプロンプトを入力して、期待する回答が得られるまで反復対話を続けてください。<br>
+事業部総会の中で取り上げる時間はありませんが、チーム定例会議などの余興としてお試しください。
+
+<br>
+また、ステップバイステップのプロンプトの理屈や仕組みはすぐに理解できると思いますので、<br>
+お好みのプロンプトに改造して、完成したら【エージェントの作成】から登録してみましょう。
+
+毎回プロンプトをコピペしなくても、登録したものを呼び出してすぐに利用できます。
+
+便利なプロンプトを生み出してエージェントに登録し、効率化に役立ててくださいね。
