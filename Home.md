@@ -111,6 +111,9 @@ https://www.akkodis.com/ja
 ![alt](https://github.com/lastsong1997/ict1_copilot_training/blob/main/images/image2.jpg)
 
 ## お土産① 読書感想文
+あなたは夏休みの宿題に苦しむ小学生です。
+
+そこで、Copilotと対話しながら読書感想文を作ってしまいましょう。
 
 1. 以下のプロンプトをコピーして、貼り付けてください。
 ```
