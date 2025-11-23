@@ -177,11 +177,13 @@ IOWNのしょうたい
 
 
 ## お土産② 課題の整理と検討の開始
-Fusionポータルに掲載されている課題を使って、課題解決の検討を始めるプロンプト例です。
+ブレスト形式で挙げられた課題を基に、課題解決の検討を開始するプロンプト例です。
 
-[※Fusionポータル](https://vsn365.sharepoint.com/sites/Fusion_Portal/SitePages/Copilot%E6%B4%BB%E7%94%A8%E8%A1%93%E2%91%A1%E6%83%85%E5%A0%B1%E3%81%AE%E6%95%B4%E7%90%86%E3%81%A8%E3%81%BE%E3%81%A8%E3%82%81.aspx?csf=1&web=1&e=fAKb1s&ovuser=13bce9b3-c38d-4764-b636-26955c3b5750%2cs-tsuritani%40vsn.co.jp&OR=Teams-HL&CT=1763628948220&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNTEwMTYxNjUxMSIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3d%3d&CID=6f2adba1-6044-5000-2609-555c23014c80&cidOR=SPO)
+挙げられた課題の分類とその影響度にアタリを付け、また世の中の類似例も探します。
 
-1. 下記のプロンプトを投入してください。
+ここでは、[Fusionポータルに掲載されている課題例](https://vsn365.sharepoint.com/sites/Fusion_Portal/SitePages/Copilot%E6%B4%BB%E7%94%A8%E8%A1%93%E2%91%A1%E6%83%85%E5%A0%B1%E3%81%AE%E6%95%B4%E7%90%86%E3%81%A8%E3%81%BE%E3%81%A8%E3%82%81.aspx?csf=1&web=1&e=fAKb1s&ovuser=13bce9b3-c38d-4764-b636-26955c3b5750%2cs-tsuritani%40vsn.co.jp&OR=Teams-HL&CT=1763628948220&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNTEwMTYxNjUxMSIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3d%3d&CID=6f2adba1-6044-5000-2609-555c23014c80&cidOR=SPO){:target="_blank"}を使ってCopilotとの対話を試みます。
+
+1. 以下のプロンプトをコピーして、貼り付けてください。
 
 ```
 あなたは組織の問題や課題を解決するのに優れたコンサルタントです。
