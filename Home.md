@@ -3,9 +3,11 @@ Excelを使っていて分からないことがあったとき、Web検索をし
 
 いつもの調べ物を、Copilotに尋ねた場合の返答を見てみましょう。
 1. 貸与iPhoneから**Copilotアプリ**を起動。<br>
-（M365 Copilotアプリを使う方は、**Webスイッチ側**でお願いします）
+（M365 Copilotアプリを使う方は、**Webスイッチ側**でお願いします）<br><br>
 
-1. 以下のプロンプトをコピーして、貼り付けてください。
+![alt](https://github.com/lastsong1997/ict1_copilot_training/blob/main/images/image3.jpg)
+
+2. 以下のプロンプトをコピーして、貼り付けてください。
 
 ```
 Excelで日付を自動で入力する方法はありますか？
