@@ -1,10 +1,9 @@
 ## ワーク① Copilotに話しかけてみよう
-このページは必ずEdge以外でアクセスしてください!!
+このページは必ず<b>Edge以外（推奨：Safari）</b>でアクセスしてください!!
 
-貸与iPhone＋Edgeでコピペをすると、下記のようになります。
+<u>貸与iPhone＋Edgeでコピペをすると、下記のようになります!!</u>
 
 ![alt](https://github.com/lastsong1997/ict1_copilot_training/blob/main/images/image5.jpg)
-
 
 ***
 
