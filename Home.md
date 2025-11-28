@@ -3,7 +3,7 @@
 
 <u>貸与iPhone＋Edgeでコピペをすると、下記のようになります!!</u>
 
-![alt](https://github.com/lastsong1997/ict1_copilot_training/blob/main/images/image5.jpg)
+![alt](https://github.com/lastsong1997/ict1_copilot_training/blob/main/images/image6.jpg)
 
 ***
 
